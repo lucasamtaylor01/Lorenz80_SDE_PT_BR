@@ -11,7 +11,8 @@ Este repositório tem o objetivo de organizar todos os arquivos e materiais rela
 ## ⚙️ Instalação
    1. Clone o repositório:
       ```bash
-      git clone https://github.com/lucasamtaylor01/Lorenz80_SDE.git
+      git clone https://github.com/lucasamtaylor01/TCC.git
+      cd TCC
       ```
    2. Instale as dependências necessárias
 
